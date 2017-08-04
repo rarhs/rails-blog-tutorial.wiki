@@ -35,3 +35,8 @@ redirect_to --> another request
 update --> edit action
 
 partials
+
+:references in the command line -- special data type for models
+
+belongs_to
+
